@@ -1,0 +1,8 @@
+Test Case 1: 95 -> A
+Test Case 2: 82 -> B
+Test Case 3: 74 -> C
+Test Case 4: 65 -> D
+Test Case 5: 40 -> F
+Test Case 6: -10 -> Invalid
+Test Case 7: 120 -> Invalid
+Test Case 8: abc -> Invalid
