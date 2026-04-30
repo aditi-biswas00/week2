@@ -9,4 +9,5 @@ A simple Python program that calculates student grades based on marks and provid
 - While loop and exception handling
 
 ## Run
+```bash
 python grade_calculator.py
